@@ -1,0 +1,4 @@
+bank_account_id,bank_name,currency,opening_balance
+1,Banco Austral (fictitious),ARS,450000000.0
+2,Banco Andino (fictitious),ARS,450000000.0
+3,Global Trust Bank (fictitious),USD,600000.0

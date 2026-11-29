@@ -1,0 +1,9 @@
+vendor_id,vendor_name,category,currency
+V001,CloudCore Hosting (fictitious),Cloud infrastructure,USD
+V002,CardNet Processing (fictitious),Card network fees,USD
+V003,Oficinas Centro (fictitious),Rent,ARS
+V004,SoftStack Licenses (fictitious),Software,USD
+V005,Impulso Marketing (fictitious),Marketing,ARS
+V006,Talento Externo (fictitious),Contractors,ARS
+V007,Seguridad Digital (fictitious),Security & compliance,USD
+V008,Logística Express (fictitious),Operations services,ARS
